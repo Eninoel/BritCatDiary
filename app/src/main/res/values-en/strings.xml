@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">BritCat</string>
+    <string name="app_subtitle">Cat diary</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_diary">Diary</string>
+    <string name="nav_statistics">Statistics</string>
+    <string name="nav_health">Health</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home Screen -->
+    <string name="home_last_feeding">Last feeding</string>
+    <string name="home_hours_ago">%1$d h ago</string>
+    <string name="home_minutes_ago">%1$d min ago</string>
+    <string name="home_today">Today</string>
+    <string name="home_quick_actions">Quick actions</string>
+    <string name="home_no_events">No entries for today yet</string>
+    <string name="home_feed_cat">Feed</string>
+    <string name="home_litter">Litter</string>
+    <string name="home_weight">Weigh</string>
+    <string name="home_note">Note</string>
+
+    <!-- Feeding -->
+    <string name="feeding_title">Feeding</string>
+    <string name="feeding_type_dry">Dry food</string>
+    <string name="feeding_type_wet">Wet food</string>
+    <string name="feeding_type_treat">Treat</string>
+    <string name="feeding_type_water">Water</string>
+    <string name="feeding_type_supplement">Supplement</string>
+    <string name="feeding_type_other">Other</string>
+    <string name="feeding_brand">Food brand</string>
+    <string name="feeding_amount">Amount</string>
+    <string name="feeding_grams">g</string>
+    <string name="feeding_portions">port.</string>
+    <string name="feeding_appetite_all">Ate everything</string>
+    <string name="feeding_appetite_partial">Partially</string>
+    <string name="feeding_appetite_refused">Refused</string>
+    <string name="feeding_templates">Templates</string>
+    <string name="feeding_add_brand">Add food</string>
+
+    <!-- Litter -->
+    <string name="litter_title">Litter box</string>
+    <string name="litter_type_pee">Pee</string>
+    <string name="litter_type_poop">Poop</string>
+    <string name="litter_type_both">Both</string>
+    <string name="litter_clean">Litter cleaned</string>
+    <string name="litter_consistency">Consistency</string>
+    <string name="litter_size_small">Small</string>
+    <string name="litter_size_normal">Normal</string>
+    <string name="litter_size_large">Large</string>
+    <string name="litter_problems">Problems noticed</string>
+    <string name="litter_strain">Straining</string>
+    <string name="litter_blood">Blood</string>
+    <string name="litter_missed">Missed the box</string>
+    <string name="litter_photo">Photo</string>
+
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="note">Note</string>
+    <string name="note_hint">Add a note…</string>
+    <string name="time">Time</string>
+    <string name="now">Now</string>
+    <string name="undo">Undo</string>
+    <string name="deleted">Deleted</string>
+    <string name="saved">Saved</string>
+    <string name="error_generic">Something went wrong</string>
+    <string name="error_no_network">No network connection</string>
+
+    <!-- Diary -->
+    <string name="diary_title">Diary</string>
+    <string name="diary_empty">Diary is empty. Add your first entry!</string>
+    <string name="diary_today">Today</string>
+    <string name="diary_yesterday">Yesterday</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Statistics</string>
+    <string name="stats_day">Day</string>
+    <string name="stats_week">Week</string>
+    <string name="stats_month">Month</string>
+    <string name="stats_custom">Custom</string>
+    <string name="stats_feedings">Feedings</string>
+    <string name="stats_total_food">Total food</string>
+    <string name="stats_avg_interval">Avg interval</string>
+    <string name="stats_litter_visits">Litter visits</string>
+    <string name="stats_refusal_rate">Refusal rate</string>
+    <string name="stats_vs_previous">vs previous period</string>
+    <string name="stats_insights">Insights</string>
+    <string name="stats_export">Export</string>
+    <string name="stats_export_pdf">PDF report</string>
+    <string name="stats_export_csv">CSV data</string>
+
+    <!-- Insights -->
+    <string name="insight_no_litter_24h">No litter records for over 24h</string>
+    <string name="insight_low_appetite">Decreased appetite for %1$d days</string>
+    <string name="insight_frequent_litter">Unusually frequent litter visits</string>
+    <string name="insight_no_records_today">No entries today yet</string>
+
+    <!-- Health -->
+    <string name="health_title">Health</string>
+    <string name="health_weight">Weight</string>
+    <string name="health_weight_chart">Weight chart</string>
+    <string name="health_weight_add">Add weighing</string>
+    <string name="health_weight_grams">%1$d g</string>
+    <string name="health_weight_kg">%1$.1f kg</string>
+    <string name="health_reminders">Reminders</string>
+    <string name="health_reminder_add">New reminder</string>
+    <string name="health_vaccinations">Vaccinations</string>
+    <string name="health_medications">Medications</string>
+    <string name="health_symptoms">Symptoms</string>
+    <string name="health_breed_weight_norm">British norm: 4–8 kg</string>
+
+    <!-- Reminders -->
+    <string name="reminder_feeding">Feeding</string>
+    <string name="reminder_litter_clean">Litter cleaning</string>
+    <string name="reminder_pill">Pills</string>
+    <string name="reminder_deworm">Deworming</string>
+    <string name="reminder_vaccine">Vaccination</string>
+    <string name="reminder_vet">Vet visit</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_cat_info">Cat info</string>
+    <string name="profile_name">Name</string>
+    <string name="profile_birth_date">Date of birth</string>
+    <string name="profile_sex">Sex</string>
+    <string name="profile_sex_male">Male</string>
+    <string name="profile_sex_female">Female</string>
+    <string name="profile_color">Color</string>
+    <string name="profile_chip">Chip number</string>
+    <string name="profile_photo">Photo</string>
+    <string name="profile_members">Members</string>
+    <string name="profile_invite">Invite</string>
+    <string name="profile_invite_code">Invitation code</string>
+    <string name="profile_invite_share">Share link</string>
+    <string name="profile_role_owner">Owner</string>
+    <string name="profile_role_editor">Editor</string>
+    <string name="profile_role_viewer">View only</string>
+    <string name="profile_remove_access">Revoke access</string>
+    <string name="profile_achievements">Achievements</string>
+    <string name="profile_backup">Backup</string>
+    <string name="profile_settings">Settings</string>
+    <string name="profile_logout">Sign out</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome">Welcome!</string>
+    <string name="auth_sign_in_google">Sign in with Google</string>
+    <string name="auth_sign_in_email">Sign in with email</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_register">Create account</string>
+    <string name="auth_or">or</string>
+
+    <!-- Time units -->
+    <string name="time_hours">h</string>
+    <string name="time_minutes">min</string>
+    <string name="time_days">d</string>
+
+    <!-- Achievements -->
+    <string name="achievement_7days">7 days streak</string>
+    <string name="achievement_30days">30 days streak</string>
+    <string name="achievement_first_entry">First entry</string>
+    <string name="achievement_100entries">100 entries</string>
+</resources>

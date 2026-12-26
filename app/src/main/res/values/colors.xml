@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- British Shorthair palette -->
+    <!-- Primary: grey-blue -->
+    <color name="primary">#7C8DA6</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#D4DEED</color>
+    <color name="on_primary_container">#3B4252</color>
+
+    <!-- Secondary: graphite -->
+    <color name="secondary">#3B4252</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#C8CDD6</color>
+    <color name="on_secondary_container">#1A1D24</color>
+
+    <!-- Accent: copper-orange (British eye color) -->
+    <color name="accent">#E0863B</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="accent_container">#FFDDB8</color>
+    <color name="on_accent_container">#5C3600</color>
+
+    <!-- Background: warm cream -->
+    <color name="background">#F5F3EF</color>
+    <color name="on_background">#1C1B1F</color>
+    <color name="surface">#F5F3EF</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="surface_variant">#E2E2E8</color>
+    <color name="on_surface_variant">#44474E</color>
+
+    <!-- Error -->
+    <color name="error">#BA1A1A</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <!-- Outline -->
+    <color name="outline">#74777F</color>
+    <color name="outline_variant">#C4C6D0</color>
+
+    <!-- Dark theme -->
+    <color name="dark_background">#1A1D24</color>
+    <color name="dark_surface">#242830</color>
+    <color name="dark_on_surface">#E4E2E6</color>
+    <color name="dark_primary">#A8B8D0</color>
+    <color name="dark_accent">#F0A050</color>
+</resources>

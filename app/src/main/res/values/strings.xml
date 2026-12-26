@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Британец</string>
+    <string name="app_subtitle">Дневник кота</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_diary">Дневник</string>
+    <string name="nav_statistics">Статистика</string>
+    <string name="nav_health">Здоровье</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- Home Screen -->
+    <string name="home_last_feeding">Последнее кормление</string>
+    <string name="home_hours_ago">%1$d ч назад</string>
+    <string name="home_minutes_ago">%1$d мин назад</string>
+    <string name="home_today">Сегодня</string>
+    <string name="home_quick_actions">Быстрые действия</string>
+    <string name="home_no_events">Пока нет записей за сегодня</string>
+    <string name="home_feed_cat">Покормить</string>
+    <string name="home_litter">Лоток</string>
+    <string name="home_weight">Взвесить</string>
+    <string name="home_note">Заметка</string>
+
+    <!-- Feeding -->
+    <string name="feeding_title">Кормление</string>
+    <string name="feeding_type_dry">Сухой корм</string>
+    <string name="feeding_type_wet">Влажный корм</string>
+    <string name="feeding_type_treat">Лакомство</string>
+    <string name="feeding_type_water">Вода</string>
+    <string name="feeding_type_supplement">Добавка</string>
+    <string name="feeding_type_other">Другое</string>
+    <string name="feeding_brand">Название корма</string>
+    <string name="feeding_amount">Количество</string>
+    <string name="feeding_grams">г</string>
+    <string name="feeding_portions">порц.</string>
+    <string name="feeding_appetite_all">Съел всё</string>
+    <string name="feeding_appetite_partial">Частично</string>
+    <string name="feeding_appetite_refused">Отказался</string>
+    <string name="feeding_templates">Шаблоны</string>
+    <string name="feeding_add_brand">Добавить корм</string>
+
+    <!-- Litter -->
+    <string name="litter_title">Лоток</string>
+    <string name="litter_type_pee">Пописал</string>
+    <string name="litter_type_poop">Покакал</string>
+    <string name="litter_type_both">Оба</string>
+    <string name="litter_clean">Чистка лотка</string>
+    <string name="litter_consistency">Консистенция</string>
+    <string name="litter_size_small">Мало</string>
+    <string name="litter_size_normal">Норм</string>
+    <string name="litter_size_large">Много</string>
+    <string name="litter_problems">Были проблемы</string>
+    <string name="litter_strain">Напряжение</string>
+    <string name="litter_blood">Кровь</string>
+    <string name="litter_missed">Мимо лотка</string>
+    <string name="litter_photo">Фото</string>
+
+    <!-- Common -->
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Редактировать</string>
+    <string name="note">Заметка</string>
+    <string name="note_hint">Добавить заметку…</string>
+    <string name="time">Время</string>
+    <string name="now">Сейчас</string>
+    <string name="undo">Отменить</string>
+    <string name="deleted">Удалено</string>
+    <string name="saved">Сохранено</string>
+    <string name="error_generic">Что-то пошло не так</string>
+    <string name="error_no_network">Нет подключения к сети</string>
+
+    <!-- Diary -->
+    <string name="diary_title">Дневник</string>
+    <string name="diary_empty">Дневник пуст. Добавьте первую запись!</string>
+    <string name="diary_today">Сегодня</string>
+    <string name="diary_yesterday">Вчера</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Статистика</string>
+    <string name="stats_day">День</string>
+    <string name="stats_week">Неделя</string>
+    <string name="stats_month">Месяц</string>
+    <string name="stats_custom">Свой</string>
+    <string name="stats_feedings">Кормлений</string>
+    <string name="stats_total_food">Всего корма</string>
+    <string name="stats_avg_interval">Средний интервал</string>
+    <string name="stats_litter_visits">Походов в лоток</string>
+    <string name="stats_refusal_rate">Доля отказов</string>
+    <string name="stats_vs_previous">к прошлому периоду</string>
+    <string name="stats_insights">Инсайты</string>
+    <string name="stats_export">Экспорт</string>
+    <string name="stats_export_pdf">PDF отчёт</string>
+    <string name="stats_export_csv">CSV данные</string>
+
+    <!-- Insights -->
+    <string name="insight_no_litter_24h">Нет записей о лотке более 24 ч</string>
+    <string name="insight_low_appetite">Снижение аппетита %1$d дня подряд</string>
+    <string name="insight_frequent_litter">Необычно частые походы в лоток</string>
+    <string name="insight_no_records_today">Сегодня ещё нет записей</string>
+
+    <!-- Health -->
+    <string name="health_title">Здоровье</string>
+    <string name="health_weight">Вес</string>
+    <string name="health_weight_chart">График веса</string>
+    <string name="health_weight_add">Добавить взвешивание</string>
+    <string name="health_weight_grams">%1$d г</string>
+    <string name="health_weight_kg">%1$.1f кг</string>
+    <string name="health_reminders">Напоминания</string>
+    <string name="health_reminder_add">Новое напоминание</string>
+    <string name="health_vaccinations">Прививки</string>
+    <string name="health_medications">Лекарства</string>
+    <string name="health_symptoms">Симптомы</string>
+    <string name="health_breed_weight_norm">Норма для британца: 4–8 кг</string>
+
+    <!-- Reminders -->
+    <string name="reminder_feeding">Кормление</string>
+    <string name="reminder_litter_clean">Чистка лотка</string>
+    <string name="reminder_pill">Таблетки</string>
+    <string name="reminder_deworm">Обработка от паразитов</string>
+    <string name="reminder_vaccine">Вакцинация</string>
+    <string name="reminder_vet">Визит к ветеринару</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Профиль</string>
+    <string name="profile_cat_info">Информация о коте</string>
+    <string name="profile_name">Имя</string>
+    <string name="profile_birth_date">Дата рождения</string>
+    <string name="profile_sex">Пол</string>
+    <string name="profile_sex_male">Кот</string>
+    <string name="profile_sex_female">Кошка</string>
+    <string name="profile_color">Окрас</string>
+    <string name="profile_chip">Номер чипа</string>
+    <string name="profile_photo">Фото</string>
+    <string name="profile_members">Участники</string>
+    <string name="profile_invite">Пригласить</string>
+    <string name="profile_invite_code">Код приглашения</string>
+    <string name="profile_invite_share">Поделиться ссылкой</string>
+    <string name="profile_role_owner">Владелец</string>
+    <string name="profile_role_editor">Редактор</string>
+    <string name="profile_role_viewer">Только просмотр</string>
+    <string name="profile_remove_access">Отозвать доступ</string>
+    <string name="profile_achievements">Достижения</string>
+    <string name="profile_backup">Резервная копия</string>
+    <string name="profile_settings">Настройки</string>
+    <string name="profile_logout">Выйти</string>
+
+    <!-- Auth -->
+    <string name="auth_welcome">Добро пожаловать!</string>
+    <string name="auth_sign_in_google">Войти через Google</string>
+    <string name="auth_sign_in_email">Войти по e-mail</string>
+    <string name="auth_email">E-mail</string>
+    <string name="auth_password">Пароль</string>
+    <string name="auth_register">Создать аккаунт</string>
+    <string name="auth_or">или</string>
+
+    <!-- Time units -->
+    <string name="time_hours">ч</string>
+    <string name="time_minutes">мин</string>
+    <string name="time_days">дн</string>
+
+    <!-- Achievements -->
+    <string name="achievement_7days">7 дней подряд</string>
+    <string name="achievement_30days">30 дней подряд</string>
+    <string name="achievement_first_entry">Первая запись</string>
+    <string name="achievement_100entries">100 записей</string>
+</resources>
